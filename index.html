@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mina Babaei | Developer, UI/UX Designer and Web Designer">
+    <title>Mina Babaei | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">MINA.</div>
+
+        <nav>
+            <a href="#home" data-en="Home" data-fa="خانه">Home</a>
+            <a href="#about" data-en="About" data-fa="درباره من">About</a>
+            <a href="#skills" data-en="Skills" data-fa="مهارت‌ها">Skills</a>
+            <a href="#projects" data-en="Projects" data-fa="پروژه‌ها">Projects</a>
+            <a href="#services" data-en="Services" data-fa="خدمات">Services</a>
+            <a href="#contact" data-en="Contact" data-fa="تماس با من">Contact</a>
+        </nav>
+
+        <button onclick="changeLanguage()" type="button">
+            فارسی / English
+        </button>
+    </header>
+
+    <main>
+
+        <!-- Home -->
+        <section id="home">
+
+            <div class="hero-text">
+
+                <p data-en="WELCOME TO MY PORTFOLIO"
+                   data-fa="به نمونه‌کارهای من خوش آمدید">
+                    WELCOME TO MY PORTFOLIO
+                </p>
+
+                <h1 data-en="Hi, I'm Mina Babaei"
+                    data-fa="سلام، من مینا بابایی هستم">
+                    Hi, I'm Mina Babaei
+                </h1>
+
+                <h2 data-en="Developer | UI/UX Designer"
+                    data-fa="برنامه‌نویس | طراح UI/UX">
+                    Developer | UI/UX Designer
+                </h2>
+
+                <p data-en="I design and develop modern websites and create beautiful digital experiences."
+                   data-fa="من وب‌سایت‌های مدرن طراحی و برنامه‌نویسی می‌کنم و تجربه‌های دیجیتال جذابی می‌سازم.">
+                    I design and develop modern websites and create beautiful digital experiences.
+                </p>
+
+                <button
+                    type="button"
+                    onclick="document.getElementById('projects').scrollIntoView({behavior: 'smooth'})"
+                    data-en="View My Work"
+                    data-fa="مشاهده نمونه‌کارها">
+                    View My Work
+                </button>
+
+            </div>
+
+            <img src="hero.png" alt="Mina Digital Artwork" class="hero-image">
+
+        </section>
+
+        <!-- About -->
+        <section id="about">
+
+            <h2 data-en="About Me" data-fa="درباره من">
+                About Me
+            </h2>
+
+            <p data-en="Hi! I'm Mina Babaei. I'm a developer and UI/UX designer interested in technology and creativity."
+               data-fa="سلام! من مینا بابایی هستم. برنامه‌نویس و طراح رابط و تجربه کاربری هستم و به تکنولوژی و خلاقیت علاقه دارم.">
+                Hi! I'm Mina Babaei. I'm a developer and UI/UX designer interested in technology and creativity.
+            </p>
+
+        </section>
+
+        <!-- Skills -->
+        <section id="skills">
+
+            <h2 data-en="My Skills" data-fa="مهارت‌های من">
+                My Skills
+            </h2>
+
+            <div class="skill">
+                <h3>HTML</h3>
+                <p data-en="Building website structure."
+                   data-fa="ساختاردهی صفحات وب.">
+                    Building website structure.
+                </p>
+            </div>
+
+            <div class="skill">
+                <h3>CSS</h3>
+                <p data-en="Designing beautiful websites."
+                   data-fa="طراحی ظاهر زیبای وب‌سایت‌ها.">
+                    Designing beautiful websites.
+                </p>
+            </div>
+
+            <div class="skill">
+                <h3>JavaScript</h3>
+                <p data-en="Adding interaction to websites."
+                   data-fa="اضافه کردن قابلیت‌های تعاملی به سایت.">
+                    Adding interaction to websites.
+                </p>
+            </div>
+            <div class="skill">
+                <h3>UI/UX Design</h3>
+                <p data-en="Creating user-friendly interfaces."
+                   data-fa="طراحی رابط‌های کاربری ساده و کاربردی.">
+                    Creating user-friendly interfaces.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- Projects -->
+        <section id="projects">
+
+            <h2 data-en="My Projects" data-fa="پروژه‌های من">
+                My Projects
+            </h2>
+
+            <div class="project">
+                <h3 data-en="Personal Portfolio" data-fa="نمونه‌کار شخصی">
+                    Personal Portfolio
+                </h3>
+                <p data-en="A personal website designed and developed by me."
+                   data-fa="یک وب‌سایت شخصی که توسط من طراحی و ساخته شده است.">
+                    A personal website designed and developed by me.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3 data-en="Online Store" data-fa="فروشگاه اینترنتی">
+                    Online Store
+                </h3>
+                <p data-en="A modern online shopping website."
+                   data-fa="یک وب‌سایت مدرن برای خرید آنلاین.">
+                    A modern online shopping website.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3 data-en="Mobile App Design" data-fa="طراحی اپلیکیشن موبایل">
+                    Mobile App Design
+                </h3>
+                <p data-en="A creative design for a mobile application."
+                   data-fa="طراحی خلاقانه برای یک اپلیکیشن موبایل.">
+                    A creative design for a mobile application.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- Services -->
+        <section id="services">
+
+            <h2 data-en="My Services" data-fa="خدمات من">
+                My Services
+            </h2>
+
+            <div class="service">
+                <h3 data-en="Web Development" data-fa="توسعه وب">
+                    Web Development
+                </h3>
+                <p data-en="Building modern and responsive websites."
+                   data-fa="ساخت وب‌سایت‌های مدرن و سازگار با موبایل.">
+                    Building modern and responsive websites.
+                </p>
+            </div>
+
+            <div class="service">
+                <h3 data-en="UI/UX Design" data-fa="طراحی UI/UX">
+                    UI/UX Design
+                </h3>
+                <p data-en="Designing beautiful and user-friendly interfaces."
+                   data-fa="طراحی رابط‌های کاربری زیبا و کاربردی.">
+                    Designing beautiful and user-friendly interfaces.
+                </p>
+            </div>
+
+            <div class="service">
+                <h3 data-en="Web Design" data-fa="طراحی وب">
+                    Web Design
+                </h3>
+                <p data-en="Creating creative and modern website layouts."
+                   data-fa="طراحی ظاهر خلاقانه و مدرن وب‌سایت‌ها.">
+                    Creating creative and modern website layouts.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- Contact -->
+        <section id="contact">
+
+            <h2 data-en="Contact Me" data-fa="ارتباط با من">
+                Contact Me
+            </h2>
+
+            <p data-en="Let's connect and create something amazing!"
+               data-fa="برای ساختن چیزهای جذاب با من در ارتباط باش!">
+                Let's connect and create something amazing!
+            </p>
+
+            <div class="contact-info">
+
+                <p>
+                    Email:
+                    <a href="mailto:Babaeemmina@gmail.com">
+                        Babaeemmina@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    Instagram:
+                    <a href="https://instagram.com/iminaii"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        @iminaii
+                    </a>
+                </p>
+
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Mina Babaei. All rights reserved.</p>
+
+        <p data-en="Designed and developed by Mina."
+           data-fa="طراحی و توسعه توسط مینا.">
+            Designed and developed by Mina.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
